@@ -18,9 +18,9 @@ const phases: Phase[] = [
     id: 'w1', label: 'Week 1-2', track: 'Diagnostic',
     color: '#E20041', bg: '#FFF0F3', border: '#FECDD5',
     assumptions: [
-      { id: 'A1', headline: 'Decline concentrated in 6+ month cohorts',         method: 'Cohort retention curve, 24mo',   threshold: 'Decay slope ≥ 2× in 6+ mo vs 0-3 mo', kill: 'Acquisition drop-off dominates → pause bet' },
-      { id: 'A2', headline: 'Urban solo prof (25-35, Tier-1 SEA) dominant',     method: 'Demo + behavioral segmentation', threshold: 'Segment ≥ 30% of declining volume', kill: 'Different segment → re-run discovery' },
-      { id: 'A6', headline: 'Tracking is top-3 churn driver',                   method: 'Support tickets + exit survey + NPS', threshold: '"Delivery/ETA" in top 3 complaints', kill: 'Ranks 4+ → Layer 1 to Q3' },
+      { id: 'A1', headline: 'Decline concentrated in 6+ month cohorts', method: 'Cohort retention curve, 24mo', threshold: 'Decay slope ≥ 2× in 6+ mo vs 0-3 mo', kill: 'Acquisition drop-off dominates → pause bet' },
+      { id: 'A2', headline: 'Urban solo prof (25-35, Tier-1 SEA) dominant', method: 'Demo + behavioral segmentation', threshold: 'Segment ≥ 30% of declining volume', kill: 'Different segment → re-run discovery' },
+      { id: 'A6', headline: 'Tracking is top-3 churn driver', method: 'Support tickets + exit survey + NPS', threshold: '"Delivery/ETA" in top 3 complaints', kill: 'Ranks 4+ → Layer 1 to Q3' },
     ],
     note: 'A1 + A2 = critical pair. Both pass → bet unblocked. Either fails → bet pauses.',
   },
@@ -29,15 +29,15 @@ const phases: Phase[] = [
     color: '#5739C0', bg: '#F4F0FF', border: '#DDD6FE',
     assumptions: [
       { id: 'A3', headline: '"Feed me when cooking isn\'t viable" = dominant job', method: '5-8 JTBD switch interviews. 2 recently-lapsed.', threshold: '≥ 4 of 8 produce job without prompting', kill: 'Different job > 50% → refactor JTBD frame' },
-      { id: 'A4', headline: 'Decision fatigue = #1 unmet need',                    method: 'Interview coding + in-app micro-survey (2wk)',   threshold: 'Decision friction ≥ 40% or tops ranking', kill: 'Chef\'s Pick becomes secondary, not headline' },
+      { id: 'A4', headline: 'Decision fatigue = #1 unmet need', method: 'Interview coding + in-app micro-survey (2wk)', threshold: 'Decision friction ≥ 40% or tops ranking', kill: 'Chef\'s Pick becomes secondary, not headline' },
     ],
   },
   {
     id: 'w3', label: 'Week 3-6', track: 'Solution Validation',
     color: '#0BB5AA', bg: '#E6F7F6', border: '#99E6E2',
     assumptions: [
-      { id: 'A5', headline: 'Sub + Chef\'s Pick > either alone',           method: 'Concept test 15-20 users + WTP survey 100+',     threshold: 'Tier ladder ≥ 45% preference + spread justifies price', kill: 'Base-alone wins → Chef\'s Pick deferred 1Q' },
-      { id: 'A7', headline: 'Partners accept routine-slotted demand',      method: '8-12 partner convos across resto types',         threshold: '≥ 60% neutral-to-positive or negotiable',   kill: 'Rejection → "preferred slots" → priority queue' },
+      { id: 'A5', headline: 'Sub + Chef\'s Pick > either alone', method: 'Concept test 15-20 users + WTP survey 100+', threshold: 'Tier ladder ≥ 45% preference + spread justifies price', kill: 'Base-alone wins → Chef\'s Pick deferred 1Q' },
+      { id: 'A7', headline: 'Partners accept routine-slotted demand', method: '8-12 partner convos across resto types', threshold: '≥ 60% neutral-to-positive or negotiable', kill: 'Rejection → "preferred slots" → priority queue' },
     ],
   },
   {
@@ -50,29 +50,29 @@ const phases: Phase[] = [
 ]
 
 const ostBranches = [
-  { opp: 'Decision fatigue',         refs: 'A4',     solution: "Chef's Pick queue",       sRefs: 'A5' },
-  { opp: 'No routine anchor',        refs: 'A3, A4', solution: 'FeedFast+ base + slots',  sRefs: 'A5' },
-  { opp: 'Variety within constraints', refs: 'A3',  solution: "Rotation in Chef's Pick", sRefs: 'A5' },
-  { opp: 'Value erodes at frequency', refs: 'A8',   solution: 'Subscription pricing',    sRefs: 'A8' },
+  { opp: 'Decision fatigue', refs: 'A4', solution: "Chef's Pick queue", sRefs: 'A5' },
+  { opp: 'No routine anchor', refs: 'A3, A4', solution: 'FeedFast+ base + slots', sRefs: 'A5' },
+  { opp: 'Variety within constraints', refs: 'A3', solution: "Rotation in Chef's Pick", sRefs: 'A5' },
+  { opp: 'Value erodes at frequency', refs: 'A8', solution: 'Subscription pricing', sRefs: 'A8' },
 ]
 
 const methods = [
-  ['Cohort retention curve',        'Diagnostic',            'Slope comparisons'],
-  ['JTBD discovery interview',      'Diagnostic + Solution', 'JTBD map'],
-  ['Switch interview (Christensen)', 'Diagnostic',           'Forces of progress'],
-  ['Competitive UX teardown',       'Context',               'Teardown doc, quarterly'],
-  ['Concept test (paper prototype)', 'Solution',             'Preference ranking'],
-  ['WTP (van Westendorp)',          'Commercial',            'Acceptable price range'],
-  ['In-app micro-survey',           'Behavioral',            'Ranked friction list'],
-  ['Geo-fenced pilot',              'Commercial',            'Signup, retention, unit-econ'],
-  ['Partner discovery',             'Viability',             'Partner trade-off map'],
-  ['Ticket + exit survey mining',   'Diagnostic',            'Complaint topic ranking'],
-  ['Opportunity Solution Tree',     'Ongoing',               'Live OST bi-weekly'],
+  ['Cohort retention curve', 'Diagnostic', 'Slope comparisons'],
+  ['JTBD discovery interview', 'Diagnostic + Solution', 'JTBD map'],
+  ['Switch interview (Christensen)', 'Diagnostic', 'Forces of progress'],
+  ['Competitive UX teardown', 'Context', 'Teardown doc, quarterly'],
+  ['Concept test (paper prototype)', 'Solution', 'Preference ranking'],
+  ['WTP (van Westendorp)', 'Commercial', 'Acceptable price range'],
+  ['In-app micro-survey', 'Behavioral', 'Ranked friction list'],
+  ['Geo-fenced pilot', 'Commercial', 'Signup, retention, unit-econ'],
+  ['Partner discovery', 'Viability', 'Partner trade-off map'],
+  ['Ticket + exit survey mining', 'Diagnostic', 'Complaint topic ranking'],
+  ['Opportunity Solution Tree', 'Ongoing', 'Live OST bi-weekly'],
 ]
 
 const cadence = [
-  { freq: 'Weekly',    items: ['1-2 user convos rotating states', '30-min sync: notes + OST update'] },
-  { freq: 'Monthly',   items: ['OST evidence refresh', 'Assumption registry review', 'Competitive delta'] },
+  { freq: 'Weekly', items: ['1-2 user convos rotating states', '30-min sync: notes + OST update'] },
+  { freq: 'Monthly', items: ['OST evidence refresh', 'Assumption registry review', 'Competitive delta'] },
   { freq: 'Quarterly', items: ['Strategy health check', 'Kill / keep / continue gate'] },
 ]
 
@@ -101,8 +101,8 @@ export default function ResearchPage() {
             </p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
               {[
-                { label: 'Diagnostic',  desc: 'Is the decline mechanism what we think?',  refs: 'A1 · A2 · A6' },
-                { label: 'Solution',    desc: 'If yes, is the proposed bet correct?',      refs: 'A3 · A4 · A5 · A7 · A8' },
+                { label: 'Diagnostic', desc: 'Is the decline mechanism what we think?', refs: 'A1 · A2 · A6' },
+                { label: 'Solution', desc: 'If yes, is the proposed bet correct?', refs: 'A3 · A4 · A5 · A7 · A8' },
               ].map(i => (
                 <div key={i.label} style={{ background: 'rgba(255,255,255,.08)', border: '1px solid rgba(255,255,255,.12)', borderRadius: 10, padding: '14px 18px', flex: '1 1 220px' }}>
                   <p style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal)', marginBottom: 4, letterSpacing: '.05em', textTransform: 'uppercase' }}>{i.refs}</p>
@@ -121,7 +121,7 @@ export default function ResearchPage() {
 
         {/* ── OST ── */}
         <section style={{ marginBottom: 48 }}>
-          <p style={{ fontSize: 11, fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '.08em', marginBottom: 6 }}>Opportunity Solution Tree (Torres)</p>
+          <p style={{ fontSize: 11, fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '.08em', marginBottom: 6 }}>Opportunity Solution Tree</p>
           <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 20 }}>All branches <strong>hypothetical</strong> until the named assumption crosses threshold.</p>
 
           <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: 14, padding: 28, overflowX: 'auto' }}>

@@ -193,7 +193,7 @@ export default function PlanPage() {
         <section id="roadmap" style={{ scrollMarginTop: 'calc(var(--nav-h) + 24px)', marginBottom: 64 }}>
 
           {/* Strategy deployment */}
-          <p style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-accessible)', letterSpacing: '.08em', textTransform: 'uppercase', marginBottom: 6 }}>Strategy Deployment (Perri)</p>
+          <p style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal-accessible)', letterSpacing: '.08em', textTransform: 'uppercase', marginBottom: 6 }}>Strategy Deployment</p>
           <h2 style={{ fontSize: 'clamp(1.4rem, 2.5vw, 1.8rem)', fontWeight: 700, color: 'var(--navy)', marginBottom: 16 }}>Vision → Intent → Bet → Asks</h2>
 
           <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: 14, overflow: 'hidden', marginBottom: 40 }}>

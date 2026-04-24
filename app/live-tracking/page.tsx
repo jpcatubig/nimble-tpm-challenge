@@ -198,7 +198,7 @@ export default function LiveTrackingPage() {
             <div style={{ background: 'var(--bg)', border: '2px solid var(--border)', borderRadius: 10, padding: 16, textAlign: 'center' }}>
               <p style={{ fontSize: 10, fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '.08em', marginBottom: 4 }}>Stage 5</p>
               <p style={{ fontSize: 13, fontWeight: 700, color: 'var(--navy)', marginBottom: 2 }}>Customer Tracking Client</p>
-              <p style={{ fontSize: 11, color: 'var(--text-muted)' }}>web + mobile · WebSocket/SSE · "checking updates" as first-class state</p>
+              <p style={{ fontSize: 11, color: 'var(--text-muted)' }}>web + mobile · WebSocket/SSE · &quot;checking updates&quot; as first-class state</p>
             </div>
           </div>
         </section>

@@ -1,5 +1,8 @@
+'use client'
+
 import Link from 'next/link'
 import Comments from '@/components/ui/Comments'
+import { useEffect, useRef } from 'react'
 
 const deliverables = [
   { href: '/presentation',    emoji: '📊', bg: '#EEF2FF', label: 'Executive Presentation',      desc: '9-slide interactive deck with pyramid structure, answer-first, keyboard nav, deep-link anchors.',       arr: 'View deck' },
@@ -23,6 +26,14 @@ const frameworks = [
 ]
 
 export default function Home() {
+  const videoRef = useRef<HTMLVideoElement>(null)
+
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.volume = 0.5
+    }
+  }, [])
+
   return (
     <div className="page-shell">
 
@@ -101,9 +112,9 @@ export default function Home() {
             {/* Video */}
             <div style={{ borderRadius: 12, overflow: 'hidden', border: '1px solid rgba(255,255,255,.15)', boxShadow: '0 25px 50px -12px rgba(0,0,0,.5)', background: '#000' }}>
               <video
+                ref={videoRef}
                 src="/FeedFast.mp4"
                 autoPlay
-                muted
                 loop
                 playsInline
                 controls

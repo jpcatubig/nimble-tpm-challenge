@@ -15,18 +15,18 @@ type Risk = {
 }
 
 const risks: Risk[] = [
-  { id: 'R1',  title: 'Decline diagnosis wrong',        likelihood: 'M', impact: 'H', priority: 'Critical', owner: 'PM + Data',        risk4: 'Value',       mitigation: 'A1 cohort curve by end-Q1. Pause expansion if acquisition dominates.',                       kill: 'Q1 analytics gate' },
-  { id: 'R2',  title: "Chef's Pick picks feel off",     likelihood: 'H', impact: 'H', priority: 'Critical', owner: 'PM + ML',          risk4: 'Value',       mitigation: 'Cold-start survey + rationale strings + feedback loop before auto-commit. Skip/swap < 60%.', kill: 'Q2 trust gate' },
-  { id: 'R3',  title: 'Subscription price wrong',       likelihood: 'H', impact: 'H', priority: 'Critical', owner: 'PM + Finance',     risk4: 'Viability',   mitigation: 'Van Westendorp WTP → geo-fenced pilot → national A/B. No gut-pricing.',                     kill: 'Q3 ARR gate' },
-  { id: 'R4',  title: 'PDPA snag on personalization',   likelihood: 'M', impact: 'H', priority: 'Critical', owner: 'DPO + PM',         risk4: 'Viability',   mitigation: 'Consent is design input. Consent service Q1, before taste data. Tiered, min-necessary, 24h GPS.' },
-  { id: 'R5',  title: 'Layer 1 SLO failure',            likelihood: 'M', impact: 'M', priority: 'High',     owner: 'PM + Eng + Partners', risk4: 'Feasibility', mitigation: 'LT-S1 spike audits 3PL before build. 90-day SLO checkpoint w/ root-cause branch.',          kill: 'Q2 + Q3 tracking' },
-  { id: 'R6',  title: "Incumbent copies Chef's Pick",   likelihood: 'M', impact: 'M', priority: 'High',     owner: 'PM',               risk4: 'Value',       mitigation: 'Ship v1 Q2 — 12 mo before large platform can copy. Quarterly competitive teardown.' },
-  { id: 'R7',  title: 'Partners reject routine slots',  likelihood: 'M', impact: 'M', priority: 'High',     owner: 'Partnerships + PM', risk4: 'Viability',   mitigation: 'A7 partner discovery Q1. Fallback = priority queue / delivery window.' },
-  { id: 'R8',  title: 'Sub does not solve decay',       likelihood: 'M', impact: 'H', priority: 'Critical', owner: 'PM',               risk4: 'Value',       mitigation: 'Lead metric = subscriber cohort retention, not signup. Winback on 2-wk skip.',             kill: 'Q3 retention gate' },
-  { id: 'R10', title: 'Assumption cascade',             likelihood: 'L', impact: 'H', priority: 'High',     owner: 'PM',               risk4: 'Value',       mitigation: 'A1/A2 tested Q1 — earliest, cheapest. Weekly Torres cadence surfaces continuous signal.',  kill: 'Q1 analytics gate' },
-  { id: 'R11', title: 'Breach on personalization data', likelihood: 'L', impact: 'H', priority: 'High',     owner: 'DPO + SRE',        risk4: 'Viability',   mitigation: 'Encrypt at rest/transit. Min-necessary. 24h GPS cap. 72h PDPA notification SLA.' },
-  { id: 'R12', title: '3PL signal quality insufficient', likelihood: 'M', impact: 'M', priority: 'High',     owner: 'Eng + Partners',   risk4: 'Feasibility', mitigation: 'LT-S1 audit first. DPA/SLA enforces push cadence + uptime. Graceful UX degradation.',      kill: 'Q2 tracking gate' },
-  { id: 'R13', title: 'Org capacity wrong',             likelihood: 'M', impact: 'M', priority: 'High',     owner: 'PM + Eng Lead',    risk4: 'Feasibility', mitigation: 'Stated as assumption. Roadmap re-scoped at kickoff. Swimlane C most deferrable.' },
+  { id: 'R1', title: 'Decline diagnosis wrong', likelihood: 'M', impact: 'H', priority: 'Critical', owner: 'PM + Data', risk4: 'Value', mitigation: 'A1 cohort curve by end-Q1. Pause expansion if acquisition dominates.', kill: 'Q1 analytics gate' },
+  { id: 'R2', title: "Chef's Pick picks feel off", likelihood: 'H', impact: 'H', priority: 'Critical', owner: 'PM + ML', risk4: 'Value', mitigation: 'Cold-start survey + rationale strings + feedback loop before auto-commit. Skip/swap < 60%.', kill: 'Q2 trust gate' },
+  { id: 'R3', title: 'Subscription price wrong', likelihood: 'H', impact: 'H', priority: 'Critical', owner: 'PM + Finance', risk4: 'Viability', mitigation: 'Van Westendorp WTP → geo-fenced pilot → national A/B. No gut-pricing.', kill: 'Q3 ARR gate' },
+  { id: 'R4', title: 'PDPA snag on personalization', likelihood: 'M', impact: 'H', priority: 'Critical', owner: 'DPO + PM', risk4: 'Viability', mitigation: 'Consent is design input. Consent service Q1, before taste data. Tiered, min-necessary, 24h GPS.' },
+  { id: 'R5', title: 'Layer 1 SLO failure', likelihood: 'M', impact: 'M', priority: 'High', owner: 'PM + Eng + Partners', risk4: 'Feasibility', mitigation: 'LT-S1 spike audits 3PL before build. 90-day SLO checkpoint w/ root-cause branch.', kill: 'Q2 + Q3 tracking' },
+  { id: 'R6', title: "Incumbent copies Chef's Pick", likelihood: 'M', impact: 'M', priority: 'High', owner: 'PM', risk4: 'Value', mitigation: 'Ship v1 Q2 — 12 mo before large platform can copy. Quarterly competitive teardown.' },
+  { id: 'R7', title: 'Partners reject routine slots', likelihood: 'M', impact: 'M', priority: 'High', owner: 'Partnerships + PM', risk4: 'Viability', mitigation: 'A7 partner discovery Q1. Fallback = priority queue / delivery window.' },
+  { id: 'R8', title: 'Sub does not solve decay', likelihood: 'M', impact: 'H', priority: 'Critical', owner: 'PM', risk4: 'Value', mitigation: 'Lead metric = subscriber cohort retention, not signup. Winback on 2-wk skip.', kill: 'Q3 retention gate' },
+  { id: 'R10', title: 'Assumption cascade', likelihood: 'L', impact: 'H', priority: 'High', owner: 'PM', risk4: 'Value', mitigation: 'A1/A2 tested Q1 — earliest, cheapest. Weekly cadence surfaces continuous signal.', kill: 'Q1 analytics gate' },
+  { id: 'R11', title: 'Breach on personalization data', likelihood: 'L', impact: 'H', priority: 'High', owner: 'DPO + SRE', risk4: 'Viability', mitigation: 'Encrypt at rest/transit. Min-necessary. 24h GPS cap. 72h PDPA notification SLA.' },
+  { id: 'R12', title: '3PL signal quality insufficient', likelihood: 'M', impact: 'M', priority: 'High', owner: 'Eng + Partners', risk4: 'Feasibility', mitigation: 'LT-S1 audit first. DPA/SLA enforces push cadence + uptime. Graceful UX degradation.', kill: 'Q2 tracking gate' },
+  { id: 'R13', title: 'Org capacity wrong', likelihood: 'M', impact: 'M', priority: 'High', owner: 'PM + Eng Lead', risk4: 'Feasibility', mitigation: 'Stated as assumption. Roadmap re-scoped at kickoff. Swimlane C most deferrable.' },
 ]
 
 const rejected: Risk = {
@@ -37,17 +37,17 @@ const rejected: Risk = {
 
 const priorityColor = {
   Critical: { bg: '#FEE2E2', border: '#FCA5A5', text: '#991B1B' },
-  High:     { bg: '#FEF3C7', border: '#FCD34D', text: '#92400E' },
-  Medium:   { bg: '#DBEAFE', border: '#93C5FD', text: '#1E40AF' },
-  Low:      { bg: '#E5E7EB', border: '#D1D5DB', text: '#374151' },
+  High: { bg: '#FEF3C7', border: '#FCD34D', text: '#92400E' },
+  Medium: { bg: '#DBEAFE', border: '#93C5FD', text: '#1E40AF' },
+  Low: { bg: '#E5E7EB', border: '#D1D5DB', text: '#374151' },
   Rejected: { bg: '#F3F4F6', border: '#D1D5DB', text: '#6B7280' },
 }
 
 const risk4Color = {
-  Value:       '#E20041',
-  Usability:   '#F86410',
+  Value: '#E20041',
+  Usability: '#F86410',
   Feasibility: '#5739C0',
-  Viability:   '#0BB5AA',
+  Viability: '#0BB5AA',
 }
 
 const cellOrder: Cell[] = ['L', 'M', 'H']
@@ -61,15 +61,15 @@ function severityOf(iLevel: Cell, lLevel: Cell) {
 
 const bgFor = (sev: string) =>
   sev === 'critical' ? 'linear-gradient(135deg, rgba(226,0,65,.12), rgba(226,0,65,.05))'
-  : sev === 'high'   ? 'linear-gradient(135deg, rgba(248,100,16,.12), rgba(248,100,16,.04))'
-  : sev === 'medium' ? 'linear-gradient(135deg, rgba(87,57,192,.08), rgba(87,57,192,.03))'
-  : 'var(--bg)'
+    : sev === 'high' ? 'linear-gradient(135deg, rgba(248,100,16,.12), rgba(248,100,16,.04))'
+      : sev === 'medium' ? 'linear-gradient(135deg, rgba(87,57,192,.08), rgba(87,57,192,.03))'
+        : 'var(--bg)'
 
 const borderFor = (sev: string) =>
   sev === 'critical' ? 'rgba(226,0,65,.25)'
-  : sev === 'high'   ? 'rgba(248,100,16,.25)'
-  : sev === 'medium' ? 'rgba(87,57,192,.18)'
-  : 'var(--border)'
+    : sev === 'high' ? 'rgba(248,100,16,.25)'
+      : sev === 'medium' ? 'rgba(87,57,192,.18)'
+        : 'var(--border)'
 
 function cellRisks(l: Cell, i: Cell) {
   return risks.filter(r => r.likelihood === l && r.impact === i)

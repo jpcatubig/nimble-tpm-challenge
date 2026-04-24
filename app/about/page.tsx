@@ -26,7 +26,7 @@ export default function AboutPage() {
         <div className="page-header-inner">
           <div className="page-label">About</div>
           <h1>About this Submission</h1>
-          <p className="page-desc">John Paul Catubig · Senior TPM · Challenge tooling, time budget, and candidate note.</p>
+          <p className="page-desc">Challenge tooling, time budget, and candidate note.</p>
         </div>
       </div>
 

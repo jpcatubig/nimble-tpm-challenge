@@ -1,5 +1,5 @@
 import React from 'react'
-import { Clock, Target, Package, User, ShieldCheck, XCircle, Zap, CheckCircle2, Truck, Lock, CalendarDays, Star, Sparkles, MousePointerClick, TrendingUp, MapPin, Radio, Timer, AlertTriangle, Users, Crown, TrendingDown, AlertOctagon, XOctagon, Flag, ShieldAlert, GitPullRequest, LayoutDashboard, Database, Rocket, Activity } from 'lucide-react'
+import { Clock, Target, Package, User, ShieldCheck, XCircle, Zap, CheckCircle2, Truck, Lock, CalendarDays, Star, Sparkles, MousePointerClick, TrendingUp, MapPin, Radio, Timer, AlertTriangle, Users, Crown, TrendingDown, AlertOctagon, XOctagon, ShieldAlert, GitPullRequest, LayoutDashboard, Rocket, Activity } from 'lucide-react'
 
 export interface Slide {
   id: string
@@ -113,7 +113,7 @@ export const slides: Slide[] = [
               <span style={{ color: C.muted }}>→</span>
               <span style={{ color: C.white, fontWeight: 600 }}>FeedFast+ Base</span>
               <span style={{ color: C.muted }}>→</span>
-              <span style={{ color: C.teal, fontWeight: 700 }}>Chef's Pick AI</span>
+              <span style={{ color: C.teal, fontWeight: 700 }}>Chef&apos;s Pick AI</span>
             </div>
           </div>
           <div style={{ ...card(), flex: 1 }}>
@@ -278,10 +278,10 @@ export const slides: Slide[] = [
             flex: 1,
             display: 'flex', flexDirection: 'column', justifyContent: 'center'
           }}>
-            <div style={{ position: 'absolute', top: 10, right: 20, fontSize: 80, color: 'rgba(11,181,170,.15)', fontFamily: 'serif', lineHeight: 1, userSelect: 'none' }}>"</div>
+            <div style={{ position: 'absolute', top: 10, right: 20, fontSize: 80, color: 'rgba(11,181,170,.15)', fontFamily: 'serif', lineHeight: 1, userSelect: 'none' }}>&quot;</div>
             <div style={label()}>Job to be done</div>
             <div style={{ fontSize: 'clamp(1.4rem, 2.8vw, 2rem)', fontWeight: 800, color: C.white, lineHeight: 1.2, letterSpacing: '-.02em', maxWidth: '90%', marginTop: 4 }}>
-              "Feed me when cooking isn't viable."
+              &quot;Feed me when cooking isn&apos;t viable.&quot;
             </div>
           </div>
 
@@ -295,7 +295,7 @@ export const slides: Slide[] = [
             <div style={{ ...card(), flex: 1, borderTop: `4px solid ${C.amber}`, background: 'rgba(255,255,255,.03)' }}>
               <div style={{ fontSize: 10, color: C.amber, fontWeight: 800, marginBottom: 6, textTransform: 'uppercase', letterSpacing: '.08em' }}>Weeknight fuel</div>
               <div style={{ fontSize: 14, color: C.white, fontWeight: 700, marginBottom: 4 }}>Tired after work</div>
-              <div style={{ fontSize: 12, color: C.dim }}>Can't face cooking or deciding</div>
+              <div style={{ fontSize: 12, color: C.dim }}>Can&apos;t face cooking or deciding</div>
             </div>
           </div>
 
@@ -429,7 +429,7 @@ export const slides: Slide[] = [
           <div>
             <p style={{ fontSize: 'clamp(1.1rem, 2vw, 1.25rem)', color: C.white, fontWeight: 500, lineHeight: 1.5, margin: 0 }}>
               The gap is not in price or selection breadth.<br/>
-              It's in the <strong style={{ color: C.teal, fontWeight: 700 }}>daily decision experience</strong> for solo repeat users on <strong style={{ color: C.amber }}>"cooking is not viable" moments</strong>.
+              It&apos;s in the <strong style={{ color: C.teal, fontWeight: 700 }}>daily decision experience</strong> for solo repeat users on <strong style={{ color: C.amber }}>&quot;cooking is not viable&quot; moments</strong>.
             </p>
           </div>
         </div>
@@ -454,7 +454,7 @@ export const slides: Slide[] = [
         }}>
           <div style={{ flex: 1 }}>
             <Pill color={C.teal}>Tier 2 Upgrade</Pill>
-            <div style={{ fontSize: 26, fontWeight: 800, color: C.teal, marginTop: 12, marginBottom: 8, letterSpacing: '-.02em' }}>Chef's Pick ✦ AI</div>
+            <div style={{ fontSize: 26, fontWeight: 800, color: C.teal, marginTop: 12, marginBottom: 8, letterSpacing: '-.02em' }}>Chef&apos;s Pick ✦ AI</div>
             <div style={{ fontSize: 13, color: C.white, lineHeight: 1.5 }}>The behavior shift. Removes the friction of choice via AI-generated, one-tap queues.</div>
           </div>
           <div style={{ width: 1, height: 80, background: 'rgba(255,255,255,.1)' }} />
@@ -789,7 +789,7 @@ export const slides: Slide[] = [
             </div>
             <div style={{ fontSize: 15, color: C.white, lineHeight: 1.6, fontWeight: 500 }}>
               Design input, not retrofit.<br/>
-              <span style={{ color: C.dim, fontWeight: 400 }}>Consent service & DSR endpoints ship Q1, strictly before Chef's Pick data collection begins.</span>
+              <span style={{ color: C.dim, fontWeight: 400 }}>Consent service & DSR endpoints ship Q1, strictly before Chef&apos;s Pick data collection begins.</span>
             </div>
           </div>
         </div>

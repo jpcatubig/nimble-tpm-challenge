@@ -12,7 +12,7 @@
     "note": "Dates illustrative at quarter altitude. Dependencies resolved from roadmap.md Mermaid block — absolute starts computed from `after` chains."
   },
   "swimlanes": [
-    { "id": "A", "label": "Lead Bet â FeedFast+ + Chef’s Pick", "capacityShare": "~50%", "color": "#2563eb" },
+    { "id": "A", "label": "Lead Bet: FeedFast+ with Chef's Pick", "capacityShare": "~50%", "color": "#2563eb" },
     { "id": "B", "label": "Platform + PDPA", "capacityShare": "~25-30%", "color": "#7c3aed" },
     { "id": "C", "label": "Live Tracking", "capacityShare": "~20-25%", "color": "#059669", "squadFormsQ2": true, "squadFormsDate": "2026-08-01", "preSquadNote": "Q1 work embedded in Squads 1+2. Squad 3 dedicated from Q2." }
   ],
